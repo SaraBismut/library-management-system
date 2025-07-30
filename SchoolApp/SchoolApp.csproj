@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="BL\**" />
+    <Compile Remove="DAL\**" />
+    <Compile Remove="Entities\**" />
+    <EmbeddedResource Remove="BL\**" />
+    <EmbeddedResource Remove="DAL\**" />
+    <EmbeddedResource Remove="Entities\**" />
+    <None Remove="BL\**" />
+    <None Remove="DAL\**" />
+    <None Remove="Entities\**" />
+    <Page Remove="BL\**" />
+    <Page Remove="DAL\**" />
+    <Page Remove="Entities\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SQLite" Version="1.0.119" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="BL\BL.csproj" />
+    <ProjectReference Include="DAL\DAL.csproj" />
+    <ProjectReference Include="Entities\Entities.csproj" />
+  </ItemGroup>
+
+</Project>

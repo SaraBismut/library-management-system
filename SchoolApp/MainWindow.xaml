@@ -1,0 +1,30 @@
+﻿<Window x:Class="SchoolApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="School Manager" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Button Grid.Row="1" Grid.Column="1" FontSize="10" Click="Button_Click">Students</Button>
+        <Button Grid.Row="1" Grid.Column="2"  FontSize="10" Click="Button_Click_1">Teachers</Button>
+        <Button Grid.Row="1" Grid.Column="3" FontSize="10" Click="LoadXmlButton_Click">Load XML</Button>
+        <Button Grid.Row="1" Grid.Column="4" FontSize="10" Click="Button_HomeroomTeacher_Click">Homeroom Teachers</Button>
+        <Button Grid.Row="1" Grid.Column="5" FontSize="10" Click="Button_Subjects_Click">Subjects</Button>
+        <Button Grid.Row="1" Grid.Column="6" FontSize="8" Click="Button_TeacherOfSubjectInClass_Click">Teacher-Subject-Class</Button>
+    </Grid>
+</Window>
